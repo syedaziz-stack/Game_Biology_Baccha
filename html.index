@@ -1,0 +1,100 @@
+# 🏥 BACHA KA MISSION: SAVE THE PATIENT! 🏥
+# A fun educational game for 5th graders in Hinglish!
+
+print("=" * 50)
+print("🏥 BACHA KA MEDICAL MISSION 🏥")
+print("=" * 50)
+print()
+print("Bacha bimar hai! Use theek karne ke liye dawai chahiye.")
+print("(The patient is sick! We need medicine to cure them!)")
+print()
+print("⚠️  Lekin! Dawai cabinet lock hai!")
+print("(But! The medicine cabinet is LOCKED!)")
+print()
+print("3 sawal sahi jawab do aur Bacha theek ho jayega!")
+print("(Answer 3 questions correctly and save the patient!)")
+print()
+print("=" * 50)
+print()
+
+# Track correct answers
+correct_answers = 0
+
+# QUESTION 1: MATH
+print("❓ SAWAL #1 (Math):")
+print("Agar 5 sebs (apples) + 3 sebs = ?")
+print("If 5 apples + 3 apples = ?")
+answer1 = input("Jawab de (Answer): ")
+
+if answer1 == "8":
+    print("✅ Sahi jawab! Medicine mil rahi hai...")
+    print("   (Correct! We're getting the medicine...)")
+    correct_answers = correct_answers + 1
+else:
+    print("❌ Oho! Galat jawab. Try again to save the patient!")
+    print("   (Wrong answer. The patient needs you!)")
+
+print()
+
+# QUESTION 2: SCIENCE
+print("❓ SAWAL #2 (Science):")
+print("Hamara sukra (planet) kaun sa hai?")
+print("What is our planet called?")
+answer2 = input("Jawab de (Answer): ")
+
+if answer2 == "Dharti" or answer2 == "Earth" or answer2 == "earth":
+    print("✅ Sahi jawab! Medicine mil rahi hai...")
+    print("   (Correct! We're getting the medicine...)")
+    correct_answers = correct_answers + 1
+else:
+    print("❌ Oho! Galat jawab. Try again to save the patient!")
+    print("   (Wrong answer. The patient needs you!)")
+
+print()
+
+# QUESTION 3: GENERAL KNOWLEDGE
+print("❓ SAWAL #3 (General Knowledge):")
+print("Kaun sa rang takazeeri (rainbow) mein sabse pehle aata hai?")
+print("Which color appears FIRST in a rainbow?")
+answer3 = input("Jawab de (Answer): ")
+
+if answer3 == "Laal" or answer3 == "Red" or answer3 == "red":
+    print("✅ Sahi jawab! Medicine mil rahi hai...")
+    print("   (Correct! We're getting the medicine...)")
+    correct_answers = correct_answers + 1
+else:
+    print("❌ Oho! Galat jawab. Try again to save the patient!")
+    print("   (Wrong answer. The patient needs you!)")
+
+print()
+print("=" * 50)
+
+# FINAL RESULT
+if correct_answers == 3:
+    print()
+    print("🎉🎉🎉 MISSION ACCOMPLISHED! 🎉🎉🎉")
+    print()
+    print("Bacha ab theek ho gaya!")
+    print("(The patient is now healthy!)")
+    print()
+    print("💊 Dawai di gaya!")
+    print("(✓ Medicine given!)")
+    print()
+    print("🌟 Bacha khush hai aur hasme raha hai!")
+    print("(★ The patient is happy and laughing!)")
+    print()
+    print("TUM SUPERHERO HO! 💪")
+    print("(YOU ARE A SUPERHERO!)")
+    print()
+else:
+    print()
+    print("Abhi kuch galat jawab the...")
+    print("(You got some answers wrong...)")
+    print(f"Tumne {correct_answers} sahi jawab diye.")
+    print(f"(You got {correct_answers} correct.)")
+    print()
+    print("Phir se try karo aur Bacha ko bacha-o!")
+    print("(Try again and save the patient!)")
+    print()
+
+print("=" * 50)
